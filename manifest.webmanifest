@@ -1,0 +1,25 @@
+{
+  "name": "Huedle",
+  "short_name": "Huedle",
+  "description": "Play Huedle, a free daily color puzzle. Solve two scored stages once a day or practice five color games as often as you like.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#f9f5f4",
+  "background_color": "#f9f5f4",
+  "icons": [
+    {
+      "src": "/assets/huedle-app-192.16367bab49a3.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/huedle-app-512.d192aecdd09d.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

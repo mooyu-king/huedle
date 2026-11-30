@@ -1,0 +1,2 @@
+# Cloudflare previews and hashed assets must use the same bytes as the local build.
+* -text

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Huedle | Daily Color Puzzle &amp; Unlimited Practice</title>
+  <meta name="description" content="Play Huedle, a free daily color puzzle. Solve two scored stages once a day or practice five color games as often as you like.">
+
+  <link rel="canonical" href="https://huedle.xyz/">
+  <meta name="theme-color" content="#f9f5f4">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/assets/huedle-favicon.359b8d875ba7.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/huedle-app-192.16367bab49a3.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Huedle">
+  <meta property="og:title" content="Huedle | Daily Color Puzzle &amp; Unlimited Practice">
+  <meta property="og:description" content="Play Huedle, a free daily color puzzle. Solve two scored stages once a day or practice five color games as often as you like.">
+  <meta property="og:url" content="https://huedle.xyz/">
+  <meta property="og:image" content="https://huedle.xyz/assets/huedle-spectrum-board.3fa075a7b8ae.webp">
+  <meta property="og:image:alt" content="Spectrum puzzle and controls in Huedle">
+  <link rel="stylesheet" href="/assets/site.4814d788f61e.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Huedle","url":"https://huedle.xyz/"}</script>
+  <script src="/assets/site.7cd586106607.js" defer></script>
+
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="wrap masthead">
+  <a class="wordmark" href="/"><img src="/assets/huedle-logo.a8b965237886.webp" width="28" height="28" alt="">Huedle</a>
+  <a class="button header-rank-link" href="/leaderboard/" title="Leaderboard"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20v-6h6v6m0 0V9h6v11m0 0v-8h6v8M2 20h20M12 3v3m-1.5-1.5h3"/></svg><span class="header-rank-copy"><span>Leaderboard</span><span class="header-rank-badge" id="header-rank" hidden></span></span></a>
+  <nav class="header-actions" aria-label="Main">
+    <a class="button header-play" href="/#play" title="Play" aria-label="Play"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l12 7-12 7z"/></svg><span>Play</span></a>
+    <a class="button header-guide" href="/#guide" title="Guide"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v14M3 5h4a6 6 0 0 1 5 3 6 6 0 0 1 5-3h4v13h-4a6 6 0 0 0-5 3 6 6 0 0 0-5-3H3z"/></svg><span>Guide</span></a>
+    <button class="button" type="button" data-install title="Install App" aria-label="Install App"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M12 7v7m-3-3 3 3 3-3m-4 7h2"/></svg><span>Install App</span></button>
+  </nav>
+</header>
+<main class="wrap" id="content"><section class="hero" aria-labelledby="game-heading">
+  <h1 id="game-heading">Huedle</h1>
+  <p>One daily challenge. Two stages. Five color games to practice anytime.</p>
+  <section id="play" class="game-shell" aria-label="Play Huedle">
+    <div class="frame-tools">
+      <nav class="session-links" aria-label="Quick game sessions"><a class="button" href="/#play" data-session="daily" aria-current="true"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="15" rx="2"/><path d="M7 3v6m10-6v6M3 11h18m-11 5 2 2 4-4"/></svg> Daily</a><a class="button" href="/?session=practice#play" data-session="practice"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 7a5 5 0 1 0 0 10c3 0 4-3.5 5.5-5s2.5-5 5.5-5a5 5 0 1 1 0 10c-3 0-4-3.5-5.5-5s-2.5-5-5.5-5Z"/></svg> Unlimited</a></nav>
+      <button class="button" id="expand-game" aria-pressed="false" aria-controls="puzzle-frame"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m0-6-5 5M10 20H4v-6m0 6 5-5"/></svg><span data-label>Expand game</span></button>
+    </div>
+    <iframe id="puzzle-frame" src="/game/?embed=1&amp;mode=strip&amp;session=daily" title="Huedle playable color gradient puzzle" width="960" height="540"></iframe>
+  </section>
+  <div class="score-links"><p id="site-scores" class="site-scores" aria-live="polite" hidden></p>
+    <a class="button ranking-action" href="/leaderboard/"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20v-6h6v6m0 0V9h6v11m0 0v-8h6v8M2 20h20M12 3v3m-1.5-1.5h3"/></svg><span>Leaderboard</span></a>
+  </div>
+  <a class="open-link" href="/game/?mode=strip">Open Huedle on its own ↗</a>
+</section>
+<div class="editorial"><section class="guide-content" id="guide" aria-labelledby="guide-title">
+  <h2 id="guide-title">How to play Huedle</h2>
+  <p>Huedle is a color gradient puzzle you can play in your browser. A smooth blend is cut into pieces and scrambled. Select any movable piece, then select another to swap them. A diamond marks a tile that stays in place. In a strip, follow the colors from one end to the other. In a grid, find the place where each tile fits with its neighbors in two directions.</p>
+  <p>The Daily Challenge gives everyone the same starting boards for that UTC date. Huedle starts with an eight-swatch warm-up and ends with a 36-tile Mosaic. If you simply want to play, open Unlimited and choose any of the five practice modes. That is also a good place to learn the controls and try a hint before committing to a scored board.</p>
+  <figure>
+    <img src="/assets/huedle-spectrum-board.3fa075a7b8ae.webp" width="643" height="504" loading="lazy" decoding="async" alt="Huedle opening board with eight colors, two fixed ends and a move counter">
+    <figcaption>The opening shape in Huedle. Use the two fixed swatches to judge where the six movable colors belong.</figcaption>
+  </figure>
+  <h3>Start with a pair you can explain</h3>
+  <p>In a Huedle strip, first decide how the color changes from one end to the other. Is it getting warmer, lighter, or both? Compare a loose swatch to the fixed endpoint and the tile that would sit on its other side. Choose the swap when it makes sense from both directions. On small screens the numbered positions tell you how to read the two rows. The numbers mark positions, so they stay in the same place when a tile moves.</p>
+  <h3>Use the edge of a grid before its center</h3>
+  <p>A Huedle grid has four fixed corners. Pick an edge, compare its anchors and find the most plausible neighbors near each end. Then look at a column to see how the palette shifts vertically. A tile can look right in its row yet sit too high or too low for its column. On a large board, complete a short run you understand, step back, and look for the strongest break in the gradient before moving another group.</p>
+  <p>When two shades look almost identical, compare one quality at a time. Start with lightness, then look at the underlying hue, and finally ask which tile looks more vivid. A grayish blue can look darker next to a bright blue even when the two have similar lightness. Look at both candidate positions before swapping. On a phone, the expanded view gives larger tiles; you can also return to the same Huedle board after adjusting screen brightness.</p>
+  <h3>Know what a swap changed</h3>
+  <p>Every Huedle swap moves two colors. Compare both new positions before judging a move. If the alignment count drops, you can undo the last swap while the round is open. Tap a selected tile again, or press Escape while it has focus, to clear the selection without changing the board. In practice, Hint marks one position to inspect. Show swap highlights the second position when you want another clue.</p>
+  <figure class="detail-figure">
+    <img src="/assets/huedle-swap-hint.747a31498611.webp" width="643" height="482" loading="lazy" decoding="async" alt="Two marked tiles in unscored Saturation practice after activating Show swap">
+    <figcaption>Huedle practice mode highlights both pieces after you request the second part of a hint.</figcaption>
+  </figure>
+  <nav class="action-group" aria-label="Play or get help"><a class="button primary" href="/#play"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l12 7-12 7z"/></svg><span>Play Daily</span></a><a class="button" href="/#faq"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 0 1 6 .5c0 2.2-3 2.3-3 4m0 3h.01"/></svg><span>FAQ</span></a></nav>
+</section>
+<section class="guide-content" id="daily" aria-labelledby="daily-title">
+  <h2 id="daily-title">Huedle Daily Challenge and scoring</h2>
+  <p>There is one scored Huedle entry per UTC day in your current browser. The first stage is built to be solved in two correct swaps. Finish it to earn 10 points and unlock Stage 2. The second stage is a six by six Mosaic with four anchors. Huedle lets you take your time, compare neighboring colors and undo a swap while the stage is open. Guided hints are reserved for practice.</p>
+  <p>Stage 2 scores the 32 movable tiles. Divide the number in the right place by 32, multiply by 100 and round to the nearest whole number. For example, placing 16 movable tiles correctly earns 50 Mosaic points. Add the 10 points from Stage 1 and that Huedle day is worth 60 points. Even a partial solution counts. A perfect Mosaic finishes the challenge automatically for a daily total of 110.</p>
+  <figure class="detail-figure"><img src="/assets/huedle-mosaic.7e89adb5d7df.webp" width="401" height="401" loading="lazy" decoding="async" alt="Six by six Mosaic board with thirty-six colored tiles and four fixed corners"><figcaption>The second Huedle stage has four fixed corners and thirty-two pieces that count toward your score.</figcaption></figure>
+  <p>When you are happy with your partial result, choose Submit and review the score before choosing Lock score. Choosing Keep playing takes you back to the same puzzle. Once confirmed, that Huedle entry is final for the date. Closing the tab before then lets you resume the same challenge when local storage is available. Each day’s awarded points contribute to your running total in the current browser.</p>
+  <p>A final online result also counts on the <a href="/leaderboard/">Huedle leaderboard</a> under a random player name. The board adds one verified final score per UTC day and shares ranks when totals match. Earlier scores saved only in your browser still count toward your browser total.</p>
+  <p>For a first Mosaic, aim to identify a few unambiguous neighbors instead of solving the whole board in one pass. You can submit those correctly placed tiles and keep the points you earned. If you want to improve tomorrow, switch to the practice Mosaic after submitting, find a similar tricky edge and test several exchanges with hints available. Your Huedle result for today stays locked while you practice.</p>
+  <figure class="detail-figure">
+    <img src="/assets/huedle-completed-gradient.aef24b30d408.webp" width="643" height="504" loading="lazy" decoding="async" alt="A completed Spectrum color sequence progressing smoothly between two fixed endpoints">
+    <figcaption>A completed Huedle strip. In the Daily Challenge, solving the first strip earns 10 points and unlocks Mosaic.</figcaption>
+  </figure>
+  <nav class="action-group" aria-label="Daily challenge actions"><a class="button primary" href="/#play"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l12 7-12 7z"/></svg><span>Play Daily</span></a><a class="button ranking-action" href="/leaderboard/"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20v-6h6v6m0 0V9h6v11m0 0v-8h6v8M2 20h20M12 3v3m-1.5-1.5h3"/></svg><span>Leaderboard</span></a></nav>
+</section>
+<section class="guide-content" id="unlimited" aria-labelledby="practice-title">
+  <h2 id="practice-title">Huedle Unlimited and five ways to practice</h2>
+  <p>Choose Unlimited to start playing right away. Huedle saves the last practice board for each mode when browser storage is available. Use New puzzle to generate another palette whenever you want. Practice gives you space to test ideas, undo freely, and use the two-step hint without adding to your daily score.</p>
+  <ul class="mode-guide">
+    <li><strong>Spectrum.</strong> Order eight swatches between two fixed ends. Start here if you want a short Huedle round with a clearly defined direction.</li>
+    <li><strong>Color field.</strong> Rebuild a four by four gradient. Work along an edge and then use the nearby row and column to check the center.</li>
+    <li><strong>Mosaic.</strong> Arrange 36 tiles across a larger gradient. Look separately at hue, brightness and intensity before comparing near neighbors.</li>
+    <li><strong>Saturation.</strong> Follow one hue from the most muted shade to the most vivid. Start with the two extremes, then compare intensity in the middle.</li>
+    <li><strong>Hex lab.</strong> Match a target color within six guesses. For a code like <code>#33AA77</code>, each channel uses two matching digits. Follow the red, green and blue feedback between guesses.</li>
+  </ul>
+  <figure class="detail-figure">
+    <img src="/assets/huedle-hex-color-lab.6b1b41e9fa87.webp" width="643" height="563" loading="lazy" decoding="async" alt="Huedle Hex lab with a target swatch, hex input and guess controls">
+    <figcaption>Huedle Hex lab is a separate practice game. Compare the target and your guesses to decide which channel to change.</figcaption>
+  </figure>
+  <nav class="action-group" aria-label="Practice actions"><a class="button primary" href="/?session=practice#play"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 7a5 5 0 1 0 0 10c3 0 4-3.5 5.5-5s2.5-5 5.5-5a5 5 0 1 1 0 10c-3 0-4-3.5-5.5-5s-2.5-5-5.5-5Z"/></svg><span>Start practice</span></a><a class="button" href="/#guide"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v14M3 5h4a6 6 0 0 1 5 3 6 6 0 0 1 5-3h4v13h-4a6 6 0 0 0-5 3 6 6 0 0 0-5-3H3z"/></svg><span>How to play</span></a></nav>
+</section>
+<section class="guide-content faq" id="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Huedle FAQ</h2>
+  <details><summary>Is Huedle free?</summary><p>Yes. Open the daily board or any practice mode in your browser. You can start a puzzle without signing in.</p></details>
+  <details><summary>How many times can I play today’s Huedle?</summary><p>You get one scored challenge per UTC date in this browser. You can pause, reload and finish that same attempt. Unlimited practice remains available.</p></details>
+  <details><summary>What is the highest daily score?</summary><p>The Huedle daily maximum is 110 points. Solving the opening strip gives 10 and placing all 32 movable Mosaic tiles correctly gives 100.</p></details>
+  <details><summary>Can I submit a partly finished Mosaic?</summary><p>Yes. Submit opens a preview of your points. Lock score confirms the result. Keep playing returns to the board with your moves intact.</p></details>
+  <details><summary>When does Huedle reset?</summary><p>The daily boards refresh at midnight UTC. Open Daily to load the current date. Previously earned points still count toward your total on this browser.</p></details>
+  <details><summary>What happens if I switch phones or clear my data?</summary><p>Huedle stores your scores and boards in your current browser. A new device, private browsing or clearing site data gives you a separate record.</p></details>
+  <details><summary>Can I play on a small phone?</summary><p>Yes. Tap one tile and then its partner. Choose Expand game when the Mosaic needs more room. It keeps the current board and selection.</p></details>
+  <details><summary>Can I play a past color puzzle?</summary><p>Open Archive to choose an earlier date for an unscored puzzle. Practice and shared puzzles never add to the Huedle daily total.</p></details>
+  <nav class="action-group" aria-label="Play or check rankings"><a class="button primary" href="/#play"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l12 7-12 7z"/></svg><span>Play Daily</span></a><a class="button ranking-action" href="/leaderboard/"><svg class="action-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20v-6h6v6m0 0V9h6v11m0 0v-8h6v8M2 20h20M12 3v3m-1.5-1.5h3"/></svg><span>Leaderboard</span></a></nav>
+</section>
+</div></main>
+<footer><div class="wrap footer-grid">
+  <div><a class="wordmark" href="/"><img src="/assets/huedle-logo.a8b965237886.webp" width="28" height="28" alt="">Huedle</a><p>Daily color challenges and unlimited practice in your browser.</p></div>
+  <nav aria-label="Footer">
+    <section><h2>Explore</h2><a href="/#play">Play the puzzle</a><a href="/?session=practice#play">Unlimited practice</a></section>
+    <section><h2>Resources</h2><a href="/#guide">How to play</a><a href="/#daily">Daily puzzle</a><a href="/#faq">FAQ</a></section>
+    <section><h2>Contact &amp; Info</h2><a href="/about/">About Us</a><a href="/privacy/">Privacy Policy</a><a href="/contact/">Contact</a><a href="/terms/">Terms of Service</a></section>
+  </nav>
+</div><div class="wrap copyright">© 2026 Huedle · huedle.xyz</div></footer>
+<dialog id="install-dialog" aria-labelledby="install-heading">
+  <h2 id="install-heading">Keep Huedle handy</h2>
+  <p>If your browser offers installation, you can open this game from your home screen. On iPhone or iPad, open the browser’s Share menu and choose Add to Home Screen if available. You can also bookmark this page or copy its link.</p>
+  <div class="dialog-buttons">
+    <button class="button primary" id="native-install" type="button" hidden>Install now</button>
+    <button class="button" id="copy-site" type="button"><span aria-hidden="true">⧉</span> Copy site link</button>
+    <form method="dialog"><button class="button" type="submit">Close</button></form>
+  </div>
+  <input id="site-link" aria-label="Site link" value="https://huedle.xyz/" readonly hidden>
+  <p id="install-status" role="status"></p>
+</dialog>
+</body>
+</html>
