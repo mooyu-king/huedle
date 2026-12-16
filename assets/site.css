@@ -86,6 +86,26 @@ footer { margin-top: 52px; border-top: 1px solid var(--line); background: #efe8f
 .footer-grid p { margin: 0; }
 .footer-grid nav a { display: flex; align-items: center; min-height: 44px; text-decoration: none; }
 .footer-grid nav a:hover { text-decoration: underline; }
+.footer-grid nav section { min-width: 0; }
+.footer-games-scroll-menu summary {
+  display: flex; justify-content: space-between; align-items: center;
+  min-height: 44px; gap: .5rem; color: var(--accent);
+  font-size: .95rem; font-weight: 700; cursor: pointer; list-style: none;
+}
+.footer-games-scroll-menu summary::-webkit-details-marker { display: none; }
+.footer-games-scroll-menu summary::after {
+  content: ""; width: .48rem; height: .48rem; margin-right: .4rem;
+  border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
+.footer-games-scroll-menu[open] summary::after { transform: rotate(225deg); }
+.footer-games-scroll-list {
+  max-height: min(15rem, 55dvh); overflow-y: auto;
+  overscroll-behavior: contain; scrollbar-width: thin;
+  scrollbar-color: var(--accent) transparent;
+}
+.footer-games-scroll-list a { overflow-wrap: anywhere; padding: .35rem .4rem; }
+.footer-games-scroll-menu :focus-visible { outline-offset: -3px; }
+.footer-games-scroll-menu :is(summary,a):is(:hover,:active) { background: var(--paper); border-radius: .5rem; }
 .copyright { border-top: 1px solid var(--line); padding: 15px 0; font-size: .86rem; color: var(--ink-soft); }
 dialog { width: min(440px, calc(100% - 24px)); padding: 20px; border: 1px solid var(--line); border-radius: 16px; color: var(--ink); background: var(--paper); }
 dialog::backdrop { background: #241b3b66; }
