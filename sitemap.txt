@@ -4,3 +4,4 @@ https://huedle.xyz/about/
 https://huedle.xyz/privacy/
 https://huedle.xyz/contact/
 https://huedle.xyz/terms/
+https://huedle.xyz/color-matching/
